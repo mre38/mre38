@@ -1,6 +1,7 @@
 # 👋 Hi, I'm Eazi
 
 I’m a **Data Analyst based in the UAE** with a deep obsession for understanding **why things happen** — not just *what* happened.
+<iframe src="https://assets.pinterest.com/ext/embed.html?id=126663808259169541" height="359" width="345" frameborder="0" scrolling="no" ></iframe>
 
 I focus on:
   🔍 **Why things happened** (past analysis)
